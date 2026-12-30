@@ -8,7 +8,7 @@
 
 Proyek computer vision untuk mendeteksi plat nomor dengan YOLO26 dan membaca karakternya dengan EasyOCR, dilengkapi mode privasi serta deteksi real-time pada video dan webcam.
 
-**Demo online:** [isi link Streamlit]
+**Demo online:** https://deteksi-plat-2zfpleslb6hjnjgfbspipp.streamlit.app/
 
 ![Tampilan aplikasi](assets/demo.png)
 
